@@ -3,11 +3,11 @@
 floating-focused sway configuration using catppuccin mocha pink (`#f38ba8`) as the primary accent.
 
 ## screenshots
-![desktop](screenshots/desktop.jpg)
+![desktop](screenshots/desktop.png)
 
 | terminal | apps |
 | :---: | :---: |
-| ![terminal](screenshots/terminal.jpg) | ![apps](screenshots/apps.jpg) |
+| ![terminal](screenshots/terminal.png) | ![apps](screenshots/apps.png) |
 
 ## stack
 - **terminal:** foot
